@@ -157,7 +157,8 @@ p { margin: 0 0 1rem; }
 .lanes h3 { font-size: 2.8rem; margin: 0 0 0.6rem; }
 .lanes a { font-family: var(--ui); font-weight: 700; font-size: 1rem; }
 
-.book-grid { display: grid; grid-template-columns: minmax(0, 17rem) 1fr; gap: 4.5rem; align-items: center; }
+.book-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
+.book-art { width: 100%; height: auto; }
 .offer-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 4rem; align-items: start; }
 .offers { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
 .offers div { border-top: 1px solid var(--midnight); padding: 1rem 0 1.1rem; }
