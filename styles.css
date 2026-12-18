@@ -223,6 +223,10 @@ p { margin: 0 0 1rem; }
 /* Footer */
 .site-footer { background: var(--midnight); color: var(--blue-soft); padding-block: 3.5rem 1.5rem; font-size: 1.05rem; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 3rem; }
+.footer-logo {
+  display: block; height: 6.5rem; aspect-ratio: var(--ratio); margin: 0.5rem 0 1.25rem; background: var(--blue);
+  -webkit-mask: url("images/logo-mask.png") center / contain no-repeat; mask: url("images/logo-mask.png") center / contain no-repeat;
+}
 .footer-name { font-size: 3rem; color: #fff; margin-bottom: 0.75rem; }
 .site-footer h2 { font-family: var(--ui); text-transform: none; font-size: 1.1rem; font-weight: 600; color: #fff; margin: 0 0 0.6rem; }
 .site-footer p { margin: 0 0 0.4rem; max-width: 26rem; }
