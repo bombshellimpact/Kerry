@@ -175,10 +175,13 @@ p { margin: 0 0 1rem; }
 @keyframes drift { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 /* Each logo is drawn in one colour from a mask image, so the colour can be changed here */
 .logo-mark {
-  display: block; height: 3.25rem; aspect-ratio: var(--ratio); background: var(--midnight);
+  display: block; height: var(--h, 3.25rem); aspect-ratio: var(--ratio); background: var(--midnight);
   -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat;
 }
 @media (max-width: 48rem) { .logos { gap: 3rem; padding: 0 1.5rem; } .logo-mark { height: 2.5rem; } }
+.partner-logos .logo-mark { background: var(--navy); }
+.partner-logos { flex-wrap: wrap; justify-content: space-between; gap: 2rem 1.5rem; padding: 0.5rem 0 1rem; }
+@media (max-width: 48rem) { .partner-logos { justify-content: flex-start; } .partner-logos .logo-mark { height: calc(var(--h) * 0.75); } }
 .partners { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; }
 .partners li { font-size: 1.9rem; line-height: 1.1; color: var(--navy); }
 
