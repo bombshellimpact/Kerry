@@ -297,6 +297,8 @@ p { margin: 0 0 1rem; }
   border: 1px solid var(--midnight); border-radius: 0; padding: 0.7rem 0.8rem;
 }
 .form .btn { justify-self: start; }
+.hp { position: absolute; left: -9999px; }
+.form-done { font: 800 2.2rem/1.1 var(--display); border-top: 3px solid var(--midnight); padding-top: 1rem; margin: 0; }
 .form-note { font-size: 0.98rem; color: var(--slate); margin: 0; }
 .form-error { font-family: var(--ui); font-weight: 600; color: #a31f1c; margin: 0; }
 

@@ -28,14 +28,23 @@ if (scale) {
   }
 }
 
-// Booking form: opens the visitor's email app with the request filled in.
-// To receive submissions without an email app, swap this for a form service.
+// Booking form.
+// When SHEET_ENDPOINT holds the web app address of the Google Apps Script, each request is
+// saved as a row in the Google Sheet (and emailed). While it is empty, the form falls back
+// to opening the visitor's email app with the request filled in.
+const SHEET_ENDPOINT = '';
+
 const form = document.getElementById('booking-form');
 if (form) {
-  form.addEventListener('submit', (e) => {
+  const error = document.getElementById('form-error');
+  const note = form.querySelector('.form-note');
+  const button = form.querySelector('button[type="submit"]');
+  if (SHEET_ENDPOINT && note) note.textContent = 'Kerry\'s team replies by email.';
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const error = document.getElementById('form-error');
     if (!form.checkValidity()) {
+      error.textContent = 'Add your name, a valid email and a few details, then send again.';
       error.hidden = false;
       const bad = form.querySelector(':invalid');
       if (bad) bad.focus();
@@ -43,6 +52,25 @@ if (form) {
     }
     error.hidden = true;
     const d = new FormData(form);
+    if (d.get('website')) return; // hidden field only bots fill in
+
+    if (SHEET_ENDPOINT) {
+      button.disabled = true;
+      button.textContent = 'Sending';
+      try {
+        // Apps Script web apps do not send CORS headers, so the reply cannot be read;
+        // a completed request is treated as sent.
+        await fetch(SHEET_ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) });
+        form.innerHTML = '<p class="form-done" role="status">Request sent. Kerry\'s team will reply by email.</p>';
+      } catch (err) {
+        button.disabled = false;
+        button.textContent = 'Send booking request';
+        error.textContent = 'The request did not send. Check your connection and try again, or email info@kerryleecrawford.com.';
+        error.hidden = false;
+      }
+      return;
+    }
+
     const lines = [
       'Name: ' + d.get('name'),
       'Email: ' + d.get('email'),
