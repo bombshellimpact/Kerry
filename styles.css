@@ -1,11 +1,12 @@
 /* Kerry Lee Crawford — site styles
-   Palette: midnight (after dark), baby blue (the Soundcrew), signal red (on air) */
+   Palette: midnight (after dark), teal from the Kerry-Lee Crawford logo, signal red (on air) */
 :root {
   --midnight: #0d1838;
-  --navy: #1b2b5e;
-  --blue: #a8d1f3;
-  --blue-soft: #dcebfa;
+  --navy: #0a5a6b;
+  --blue: #8fd3df;
+  --blue-soft: #ddf1f4;
   --paper: #f6f8fb;
+  --teal: #0891a8;
   --red: #d9322f;
   --slate: #4f5b7a;
   --display: "Archivo", "Arial Narrow", Arial, sans-serif;
@@ -53,20 +54,22 @@ p { margin: 0 0 1rem; }
 .skip:focus { left: 0; }
 
 /* Header */
-.site-header { background: var(--midnight); color: #fff; }
-.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+.site-header { background: #fff; color: var(--midnight); }
+.logo { display: block; line-height: 0; }
+.logo img { height: 60px; width: auto; }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.6rem; }
 .wordmark { font-size: 1.5rem; text-decoration: none; letter-spacing: 0.01em; }
 .site-header nav ul { list-style: none; display: flex; gap: 1.6rem; margin: 0; padding: 0; align-items: center; }
 .site-header nav a {
   font-family: var(--display); font-weight: 500; font-size: 1rem;
   text-decoration: none; padding-block: 0.4rem; border-bottom: 2px solid transparent;
 }
-.site-header nav a:hover, .site-header nav a[aria-current="page"] { border-bottom-color: var(--blue); }
-.site-header nav a.nav-cta { background: var(--red); padding: 0.5rem 1rem; border: 0; font-weight: 700; }
-.site-header nav a.nav-cta:hover { background: #fff; color: var(--midnight); }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { border-bottom-color: var(--teal); }
+.site-header nav a.nav-cta { background: var(--red); color: #fff; padding: 0.5rem 1rem; border: 0; font-weight: 700; }
+.site-header nav a.nav-cta:hover { background: var(--midnight); color: #fff; }
 .nav-toggle {
-  display: none; font: 600 1rem var(--display); color: #fff; background: none;
-  border: 1px solid var(--blue); padding: 0.45rem 0.9rem; cursor: pointer;
+  display: none; font: 600 1rem var(--display); color: var(--midnight); background: none;
+  border: 1px solid var(--midnight); padding: 0.45rem 0.9rem; cursor: pointer;
 }
 
 /* Buttons */
@@ -85,7 +88,7 @@ p { margin: 0 0 1rem; }
 /* Image frames: a quiet fallback shows until the photo is added */
 .frame {
   position: relative; overflow: hidden; background: var(--navy);
-  background-image: repeating-radial-gradient(circle at 50% 50%, transparent 0 9px, rgba(168, 209, 243, 0.16) 9px 10px);
+  background-image: repeating-radial-gradient(circle at 50% 50%, transparent 0 9px, rgba(143, 211, 223, 0.16) 9px 10px);
 }
 .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .frame.portrait { aspect-ratio: 4 / 5; }
@@ -110,12 +113,12 @@ p { margin: 0 0 1rem; }
 .hero .lede { font-size: 1.4rem; line-height: 1.45; max-width: 31rem; margin-top: 2rem; }
 
 /* Tuner dial: the career, laid out like a radio band */
-.dial { border-top: 1px solid rgba(168, 209, 243, 0.4); padding-bottom: 2.5rem; }
+.dial { border-top: 1px solid rgba(143, 211, 223, 0.4); padding-bottom: 2.5rem; }
 .dial-scale {
   position: relative; height: 26px; --x: 10%;
   background:
     repeating-linear-gradient(90deg, var(--blue) 0 2px, transparent 2px 60px) 0 0 / 100% 100% no-repeat,
-    repeating-linear-gradient(90deg, rgba(168, 209, 243, 0.55) 0 1px, transparent 1px 12px) 0 0 / 100% 12px no-repeat;
+    repeating-linear-gradient(90deg, rgba(143, 211, 223, 0.55) 0 1px, transparent 1px 12px) 0 0 / 100% 12px no-repeat;
 }
 .needle {
   position: absolute; top: -6px; left: var(--x); width: 3px; height: 44px; background: var(--red);
@@ -145,7 +148,7 @@ p { margin: 0 0 1rem; }
 .partners li { font: 800 1.5rem/1.2 var(--display); font-stretch: 72%; color: var(--navy); }
 
 /* Inner pages */
-.page-head { background: var(--midnight); color: #fff; padding-block: 3.5rem 4rem; border-top: 1px solid rgba(168, 209, 243, 0.4); }
+.page-head { background: var(--midnight); color: #fff; padding-block: 3.5rem 4rem; }
 .page-head h1 { font-size: clamp(3.25rem, 9vw, 7rem); font-stretch: 62%; font-weight: 900; line-height: 0.88; color: var(--blue); }
 .page-head .lede { font-size: 1.4rem; line-height: 1.45; max-width: 36rem; margin: 1.5rem 0 0; }
 
@@ -188,7 +191,7 @@ p { margin: 0 0 1rem; }
 .footer-name { font-size: 2.4rem; color: #fff; margin-bottom: 0.75rem; }
 .site-footer h2 { font-size: 1.15rem; font-stretch: 90%; font-weight: 600; color: #fff; margin: 0 0 0.6rem; }
 .site-footer p { margin: 0 0 0.4rem; max-width: 26rem; }
-.footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(168, 209, 243, 0.3); font-size: 0.95rem; }
+.footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(143, 211, 223, 0.3); font-size: 0.95rem; }
 
 /* Responsive */
 @media (max-width: 62rem) {
@@ -199,12 +202,12 @@ p { margin: 0 0 1rem; }
   .chapters article { grid-template-columns: 1fr; gap: 0.5rem; }
   .dial-scale { display: none; }
   .dial ol { grid-template-columns: 1fr; gap: 0; padding-top: 0; }
-  .dial li { border-bottom: 1px solid rgba(168, 209, 243, 0.3); }
+  .dial li { border-bottom: 1px solid rgba(143, 211, 223, 0.3); }
   .dial a { display: grid; grid-template-columns: 5.5rem 1fr; column-gap: 1rem; padding: 1rem 0; }
   .dial .yr { grid-row: span 2; }
   .dial .st { margin-top: 0; }
   .nav-toggle { display: block; }
-  .site-header nav { display: none; position: absolute; left: 0; right: 0; top: 4.2rem; background: var(--midnight); padding: 0.5rem 1.25rem 1.5rem; z-index: 5; }
+  .site-header nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--midnight); padding: 0.5rem 1.25rem 1.5rem; z-index: 5; }
   .site-header nav.open { display: block; }
   .site-header nav ul { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
   .site-header { position: relative; }
