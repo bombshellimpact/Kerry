@@ -244,6 +244,7 @@ p { margin: 0 0 1rem; }
 .honours dd { margin: 0.35rem 0 0; color: var(--slate); font-size: 1.05rem; line-height: 1.4; }
 @media (max-width: 62rem) { .honours { grid-template-columns: 1fr; } .media-grid .frame.portrait { justify-self: start; } .media-grid.top > div:last-child > .checks:first-child { margin-top: 0; } }
 .band-dark .btn { background: var(--blue); border-color: var(--blue); color: var(--midnight); }
+.rai-logo { width: min(100%, 26rem); height: auto; justify-self: center; }
 .band-dark { background: var(--midnight); color: #fff; }
 .band-dark .eyebrow { color: var(--blue); }
 .band-dark .h-large { color: var(--blue); }
