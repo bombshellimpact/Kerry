@@ -244,8 +244,11 @@ p { margin: 0 0 1rem; }
 .honours dd { margin: 0.35rem 0 0; color: var(--slate); font-size: 1.05rem; line-height: 1.4; }
 @media (max-width: 62rem) { .honours { grid-template-columns: 1fr; } .media-grid .frame.portrait { justify-self: start; } .media-grid.top > div:last-child > .checks:first-child { margin-top: 0; } }
 .band-dark .btn { background: var(--blue); border-color: var(--blue); color: var(--midnight); }
-.rai-heading { margin: 0.5rem 0 0; line-height: 0; }
-.rai-logo { display: block; width: min(100%, 24rem); height: auto; }
+.rai-heading { margin: 0.5rem 0 1.75rem; line-height: 0; }
+.rai-mark {
+  display: block; width: min(100%, 24rem); aspect-ratio: 900 / 341; background: var(--midnight);
+  -webkit-mask: url("images/logos/rai-media-group.png") left center / contain no-repeat; mask: url("images/logos/rai-media-group.png") left center / contain no-repeat;
+}
 .band-dark { background: var(--midnight); color: #fff; }
 .band-dark .eyebrow { color: var(--blue); }
 .band-dark .h-large { color: var(--blue); }
