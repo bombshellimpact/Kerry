@@ -161,6 +161,10 @@ p { margin: 0 0 1rem; }
 .offers dt { font-size: 1.6rem; line-height: 1; }
 .offers dd { margin: 0.3rem 0 0; font-size: 1.05rem; line-height: 1.45; color: var(--slate); }
 
+.press { background: #fff; border-top: 1px solid var(--midnight); }
+.logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem 2rem; align-items: center; justify-items: center; }
+.logos img { width: 150px; height: auto; }
+@media (max-width: 48rem) { .logos { grid-template-columns: repeat(3, 1fr); } .logos img { width: 110px; } }
 .partners { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; }
 .partners li { font-size: 1.9rem; line-height: 1.1; color: var(--navy); }
 
