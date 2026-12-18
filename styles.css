@@ -108,7 +108,7 @@ p { margin: 0 0 1rem; }
 .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .frame.portrait { aspect-ratio: 4 / 5; }
 .frame.wide { aspect-ratio: 16 / 9; margin: 1rem 0 1.25rem; }
-.frame.cover { aspect-ratio: 2 / 3; max-width: 22rem; width: 100%; background-image: none; box-shadow: 14px 14px 0 var(--midnight); }
+.frame.cover { aspect-ratio: 900 / 2209; max-width: 17rem; width: 100%; background-image: none; box-shadow: 14px 14px 0 var(--midnight); }
 .cover-fallback {
   position: absolute; inset: 0; padding: 1.75rem; display: flex; flex-direction: column; gap: 0.5rem;
   color: #fff;
@@ -157,7 +157,7 @@ p { margin: 0 0 1rem; }
 .lanes h3 { font-size: 2.8rem; margin: 0 0 0.6rem; }
 .lanes a { font-family: var(--ui); font-weight: 700; font-size: 1rem; }
 
-.book-grid { display: grid; grid-template-columns: minmax(0, 22rem) 1fr; gap: 4.5rem; align-items: center; }
+.book-grid { display: grid; grid-template-columns: minmax(0, 17rem) 1fr; gap: 4.5rem; align-items: center; }
 .offer-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 4rem; align-items: start; }
 .offers { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
 .offers div { border-top: 1px solid var(--midnight); padding: 1rem 0 1.1rem; }
