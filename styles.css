@@ -9,7 +9,7 @@
 @font-face { font-family: "Newsreader"; src: url("fonts/newsreader-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
 
 :root {
-  --midnight: #0d1838;
+  --midnight: #030f17;
   --navy: #0a5a6b;
   --blue: #8fd3df;
   --blue-soft: #ddf1f4;
@@ -119,9 +119,12 @@ p { margin: 0 0 1rem; }
 
 /* Hero */
 .hero { background: var(--midnight); color: #fff; }
-.hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem; align-items: end; padding-block: 3rem 3.5rem; }
+.hero-top { position: relative; overflow: hidden; }
+.hero-photo { position: absolute; top: 0; right: 0; width: 52%; height: 100%; object-fit: cover; object-position: left top; }
+.hero-grid { position: relative; z-index: 1; padding-block: 4.5rem 5rem; }
+.hero-text { width: 48%; }
 .hero h1 {
-  font-size: clamp(4.5rem, 15vw, 12.5rem); font-weight: 800;
+  font-size: clamp(4.5rem, 10.3vw, 8.9rem); font-weight: 800;
   line-height: 0.86; letter-spacing: 0; color: #fff;
 }
 .hero h1 span { display: block; color: var(--blue); }
@@ -218,7 +221,10 @@ p { margin: 0 0 1rem; }
 /* Responsive */
 @media (max-width: 62rem) {
   .hero-grid, .split, .book-grid, .offer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .hero .frame.portrait { max-width: 24rem; }
+  .hero-photo { position: static; display: block; width: 100%; height: auto; }
+  .hero-text { width: auto; }
+  .hero-grid { padding-block: 2.5rem; }
+  .hero h1 { font-size: clamp(4.5rem, 19vw, 9rem); }
   .lanes { grid-template-columns: 1fr; gap: 2rem; }
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   .chapters article { grid-template-columns: 1fr; gap: 0.75rem; }
