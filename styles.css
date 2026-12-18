@@ -169,7 +169,7 @@ p { margin: 0 0 1rem; }
 .logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 2.5rem; }
 /* Each logo is drawn in one colour from a mask image, so the colour can be changed here */
 .logo-mark {
-  display: block; height: 3.25rem; aspect-ratio: var(--ratio); background: var(--navy);
+  display: block; height: 3.25rem; aspect-ratio: var(--ratio); background: var(--midnight);
   -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat;
 }
 @media (max-width: 48rem) { .logos { justify-content: flex-start; } .logo-mark { height: 2.5rem; } }
