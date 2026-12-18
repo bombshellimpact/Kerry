@@ -266,7 +266,7 @@ p { margin: 0 0 1rem; }
 .rai-logo { display: block; width: min(100%, 22rem); height: auto; }
 .band-dark .inline-list li { background: rgba(143, 211, 223, 0.18); color: #fff; }
 .rai-mark {
-  display: block; width: min(100%, 24rem); aspect-ratio: 900 / 341; background: var(--midnight);
+  display: block; width: min(100%, 22rem); aspect-ratio: 900 / 341; background: var(--midnight);
   -webkit-mask: url("images/logos/rai-media-group.png") left center / contain no-repeat; mask: url("images/logos/rai-media-group.png") left center / contain no-repeat;
 }
 .band-dark { background: var(--midnight); color: #fff; }
