@@ -191,7 +191,7 @@ p { margin: 0 0 1rem; }
 
 /* Inner pages */
 .page-head { background: var(--midnight); color: #fff; padding-block: 3.5rem 4rem; }
-.page-head h1 { font-size: clamp(4rem, 11vw, 9rem); font-weight: 800; line-height: 0.88; color: var(--blue); }
+.page-head h1 { font-size: clamp(4.5rem, 10.3vw, 8.9rem); font-weight: 700; line-height: 0.9; letter-spacing: 0.01em; color: var(--blue); }
 .page-head .lede { font-size: 1.4rem; line-height: 1.45; max-width: 36rem; margin: 1.5rem 0 0; }
 
 .split { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4.5rem; align-items: start; }
