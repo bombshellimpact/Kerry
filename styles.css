@@ -164,10 +164,15 @@ p { margin: 0 0 1rem; }
 .offers dt { font-size: 1.6rem; line-height: 1; }
 .offers dd { margin: 0.3rem 0 0; font-size: 1.05rem; line-height: 1.45; color: var(--slate); }
 
-.press { background: #fff; border-top: 1px solid var(--midnight); }
-.logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem 2rem; align-items: center; justify-items: center; }
-.logos img { width: 150px; height: auto; }
-@media (max-width: 48rem) { .logos { grid-template-columns: repeat(3, 1fr); } .logos img { width: 110px; } }
+.press { background: var(--blue); padding-block: 2rem 2.25rem; }
+.press .eyebrow { margin-bottom: 1.25rem; }
+.logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 2.5rem; }
+/* Each logo is drawn in one colour from a mask image, so the colour can be changed here */
+.logo-mark {
+  display: block; height: 3.25rem; aspect-ratio: var(--ratio); background: var(--navy);
+  -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat;
+}
+@media (max-width: 48rem) { .logos { justify-content: flex-start; } .logo-mark { height: 2.5rem; } }
 .partners { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; }
 .partners li { font-size: 1.9rem; line-height: 1.1; color: var(--navy); }
 
