@@ -71,7 +71,7 @@ p { margin: 0 0 1rem; }
 /* Header */
 .site-header { background: #fff; color: var(--midnight); }
 .logo { display: block; line-height: 0; }
-.logo img { height: 60px; width: auto; }
+.logo img { height: 70px; width: auto; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.6rem; }
 .wordmark { font-size: 1.5rem; text-decoration: none; letter-spacing: 0.01em; }
 .site-header nav ul { list-style: none; display: flex; gap: 1.6rem; margin: 0; padding: 0; align-items: center; }
@@ -124,8 +124,8 @@ p { margin: 0 0 1rem; }
 .hero-grid { position: relative; z-index: 1; padding-block: 4.5rem 5rem; }
 .hero-text { width: 48%; }
 .hero h1 {
-  font-size: clamp(4.5rem, 10.3vw, 8.9rem); font-weight: 800;
-  line-height: 0.86; letter-spacing: 0; color: #fff;
+  font-size: clamp(4.5rem, 10.3vw, 8.9rem); font-weight: 700;
+  line-height: 0.9; letter-spacing: 0.01em; color: #f6f2ea;
 }
 .hero h1 span { display: block; color: var(--blue); }
 .tagline { font: 600 1rem/1 var(--ui); letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue); margin: 0 0 1.5rem; display: flex; align-items: center; gap: 0.7rem; }
@@ -225,7 +225,7 @@ p { margin: 0 0 1rem; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 3rem; }
 .footer-logo {
   display: block; height: 6.5rem; aspect-ratio: var(--ratio); margin: 0.5rem 0 1.25rem; background: var(--blue);
-  -webkit-mask: url("images/logo-mask.png") center / contain no-repeat; mask: url("images/logo-mask.png") center / contain no-repeat;
+  -webkit-mask: url("images/logo.svg") center / contain no-repeat; mask: url("images/logo.svg") center / contain no-repeat;
 }
 .footer-name { font-size: 3rem; color: #fff; margin-bottom: 0.75rem; }
 .site-footer h2 { font-family: var(--ui); text-transform: none; font-size: 1.1rem; font-weight: 600; color: #fff; margin: 0 0 0.6rem; }
